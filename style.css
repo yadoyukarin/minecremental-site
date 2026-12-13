@@ -1,0 +1,12 @@
+:root{--bg:#f6f8f4;--card:#fff;--ink:#1f2a1c;--sub:#5b6757;--acc:#3f8f2f;--gold:#b7791f;--line:#dfe6d9}
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+header{background:#2f6b24;color:#fff}header .in{max-width:880px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header img{width:40px;height:40px;image-rendering:pixelated}header a.home{color:#fff;font-weight:700;font-size:20px;text-decoration:none}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}nav a{color:#e6f4df;text-decoration:none}nav a:hover{text-decoration:underline}
+main{max-width:880px;margin:auto;padding:24px 20px 60px}h1{font-size:26px;margin:.2em 0 .6em}h2{font-size:20px;border-left:5px solid var(--acc);padding-left:10px;margin-top:2em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:14px 0}
+.price{font-size:22px;font-weight:700;color:var(--gold)}.note{color:var(--sub);font-size:14px}
+table{border-collapse:collapse;width:100%;background:var(--card)}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{width:30%;background:#eef3ea}
+.todo{background:#fff4d6;border:1px dashed var(--gold);padding:2px 6px;border-radius:4px}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px;text-align:center;padding:20px}
+footer a{color:var(--sub)}
