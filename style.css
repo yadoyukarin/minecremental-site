@@ -81,9 +81,11 @@ th{width:30%;background:#f3efe4;font-weight:700}
 .step p{margin:.3em 0;font-size:15px;color:#3c4237}
 
 /* ---- 品物 ---- */
-.item{overflow:hidden;border-top:4px solid var(--gold)}
-.pic{float:left;width:128px;height:128px;image-rendering:pixelated;border-radius:12px;margin:0 20px 8px 0;box-shadow:0 6px 14px rgba(0,0,0,.25)}
-@media(max-width:560px){.pic{float:none;display:block;margin:0 0 12px}.hero{padding:32px 22px 44px}.hero h1{font-size:28px}nav{margin-left:0}}
+.item{display:flex;gap:20px;align-items:flex-start;border-top:4px solid var(--gold)}
+.item .txt{flex:1;min-width:0}
+.item .qty{font-size:13px;color:#6b7065;margin-top:.2em}
+.pic{flex:none;width:128px;height:128px;image-rendering:pixelated;border-radius:12px;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+@media(max-width:560px){.item{display:block}.pic{display:block;margin:0 0 12px}.hero{padding:32px 22px 44px}.hero h1{font-size:28px}nav{margin-left:0}}
 
 /* ---- 足 ---- */
 footer{background:var(--stone-d);color:#aab0b8;font-size:13px;text-align:center;padding:26px 20px;line-height:1.9}
