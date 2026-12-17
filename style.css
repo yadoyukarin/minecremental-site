@@ -80,6 +80,25 @@ th{width:30%;background:#f3efe4;font-weight:700}
 .step .ic{font-size:26px;float:right;line-height:1}
 .step p{margin:.3em 0;font-size:15px;color:#3c4237}
 
+/* ---- 画像つきの紹介 ---- */
+.feat{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:center;margin:18px 0 22px;background:var(--card);border:1px solid var(--line);
+  border-radius:18px;padding:14px;box-shadow:0 6px 18px rgba(60,50,30,.06)}
+.feat.rev{grid-template-columns:1fr 1.35fr}
+.feat.rev .shot{order:2}
+.feat .txt{padding:6px 10px 6px 4px}
+.feat.rev .txt{padding:6px 4px 6px 14px}
+.feat .txt p{margin:.4em 0;font-size:15px;color:#3c4237}
+.feat .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;font-weight:800;color:#fff;
+  background:linear-gradient(180deg,#72c247,var(--grass));box-shadow:0 3px 0 var(--grass-d);margin-bottom:4px}
+.feat h3{font-size:20px}
+.badge{display:inline-block;font-size:12px;font-weight:800;padding:2px 10px;border-radius:99px;background:var(--stone);color:#fff;margin-bottom:4px}
+.shot{display:block;border-radius:12px;overflow:hidden;background:var(--stone-d);box-shadow:0 8px 20px rgba(0,0,0,.22);line-height:0}
+.shot img{display:block;width:100%;height:auto;transition:transform .3s}
+.shot:hover img,.shot a:hover img{transform:scale(1.03)}
+.shot.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;background:#2b2433}
+.shot.pair a{display:block;overflow:hidden;border-radius:8px}
+@media(max-width:720px){.feat,.feat.rev{grid-template-columns:1fr;gap:12px}.feat.rev .shot{order:0}.feat .txt,.feat.rev .txt{padding:4px 8px 8px}}
+
 /* ---- 品物 ---- */
 .item{display:flex;gap:20px;align-items:flex-start;border-top:4px solid var(--gold)}
 .item .txt{flex:1;min-width:0}
