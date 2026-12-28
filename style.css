@@ -129,8 +129,9 @@ footer a{color:#d6dbe1}
 .item ul,.item ol{overflow:hidden}
 @media(max-width:560px){header{position:static}}
 
-/* 3つの遊びは同じ幅で。スマートフォンでは1列にする。 */
-.grid.modes{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* 遊びの数が増えても同じ幅。狭い画面では2列、スマートフォンでは1列にする。 */
+.grid.modes{grid-template-columns:repeat(4,minmax(0,1fr))}
 .grid.modes .step a{font-weight:700;font-size:14px}
-@media(max-width:720px){.grid.modes{grid-template-columns:1fr}}
+@media(max-width:960px){.grid.modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid.modes{grid-template-columns:1fr}}
 @media(max-width:560px){.hero h1{font-size:clamp(17px,5.65vw,28px)}}
